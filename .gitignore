@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit temporary and config files
+.streamlit/
+*.port
+
+# Antigravity CLI and Gemini metadata
+.antigravitycli/
+.gemini/
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Vercel implementation plan and scratch files
+vercel_implementation.md
